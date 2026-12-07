@@ -1,0 +1,118 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dribbble Clone</title>
+    <link rel="stylesheet" href="{% static 'dribble_app/style.css' %}">
+</head>
+<body>
+
+<nav class="navbar">
+    <h2 class="logo">dribbble<span>.</span></h2>
+
+    <div class="nav-links">
+        <a href="#inspiration">Inspiration</a>
+        <a href="#shots">Find Work</a>
+        <a href="#learn">Learn Design</a>
+        <a href="#join">Go Pro</a>
+    </div>
+
+    <div class="nav-buttons">
+        <a href="#join">Sign In</a>
+        <a href="#join" class="signup">Sign Up</a>
+    </div>
+</nav>
+
+<section class="hero" id="inspiration">
+    <h1>Discover the World's<br>Top Creative Designs</h1>
+    <p>Explore amazing designs and get inspired by creative professionals.</p>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search designs...">
+        <button onclick="searchDesigns()">Search</button>
+    </div>
+
+    <p class="trending">Trending: Web Design | Branding | Illustration | UI/UX</p>
+</section>
+
+<section class="gallery" id="shots">
+    <h2>Explore Inspiring Designs</h2>
+
+    <div class="design-grid">
+
+        <div class="design-card">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="Dashboard">
+            <div class="details">
+                <h3>Dashboard Design</h3>
+                <span>♥ 245</span>
+            </div>
+            <p>by Alex Morgan</p>
+        </div>
+
+        <div class="design-card">
+            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600" alt="Branding">
+            <div class="details">
+                <h3>Creative Branding</h3>
+                <span>♥ 189</span>
+            </div>
+            <p>by Sarah Design</p>
+        </div>
+
+        <div class="design-card">
+            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=600" alt="Website">
+            <div class="details">
+                <h3>Website Design</h3>
+                <span>♥ 320</span>
+            </div>
+            <p>by John Smith</p>
+        </div>
+
+        <div class="design-card">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600" alt="Digital Art">
+            <div class="details">
+                <h3>Digital Art</h3>
+                <span>♥ 156</span>
+            </div>
+            <p>by Emily Rose</p>
+        </div>
+
+        <div class="design-card">
+            <img src="https://images.unsplash.com/photo-1557683316-973673baf926?w=600" alt="Abstract">
+            <div class="details">
+                <h3>Abstract Design</h3>
+                <span>♥ 278</span>
+            </div>
+            <p>by David Lee</p>
+        </div>
+
+        <div class="design-card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Workspace">
+            <div class="details">
+                <h3>Workspace UI</h3>
+                <span>♥ 210</span>
+            </div>
+            <p>by Michael</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="join-section" id="join">
+    <h1>Find Your Next Design Inspiration</h1>
+    <p>Join our creative community and discover amazing designs.</p>
+    <button onclick="window.location.href='#shots'">Explore Designs</button>
+</section>
+
+<footer id="learn">
+    <h2>dribbble.</h2>
+    <p>Created by: YOUR NAME</p>
+    <p>Register Number: YOUR REGISTER NUMBER</p>
+    <p>© 2026 Dribbble Clone. All Rights Reserved.</p>
+</footer>
+
+<script src="{% static 'dribble_app/script.js' %}"></script>
+</body>
+</html>
